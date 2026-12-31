@@ -1,5 +1,5 @@
 :root {
-  --bg: #ffffff;
+  --bg: #f0f0f0;
   --text: #1a1a1a;
   --accent: #1f4e8c;
   --border: #c8c8c8;
@@ -8,6 +8,7 @@
   --font: system-ui, sans-serif;
 }
 
+html { font-size: 137.5%; }
 body { background: var(--bg); color: var(--text); font-family: var(--font); margin: 0; }
 main { max-width: 36rem; margin: 2rem auto; padding: 0 1rem; }
 
@@ -20,7 +21,25 @@ input, select, button {
 button { cursor: pointer; }
 button[type="submit"] { background: var(--accent); border-color: var(--accent); color: #fff; }
 
-#courses { margin: var(--gap) 0; }
+#main-header {
+    font-family: "Oranienbaum", serif;
+    font-size: 3rem;
+    letter-spacing: 0.2ch;
+}
+
+#form {
+    margin: var(--gap) 0;
+    border: 5px groove aliceblue;
+    padding: 10px;
+    background-color: aliceblue;
+}
+#form > label {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
 .course { display: flex; flex-wrap: wrap; gap: var(--gap); margin-bottom: var(--gap); }
 .name { flex: 1; min-width: 10rem; }
 .credits { width: 7.5rem; }

@@ -1,35 +1,39 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>GPA calculator</title>
-  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>GPA calculator</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oranienbaum&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../static/style.css">
 </head>
 <body>
-  <main>
-    <h1>GPA calculator</h1>
+    <div id="flex-container">
+        <main>
+            <h1 id="main-header">GPA Calculator</h1>
 
-    <label>Grading scheme <select id="scheme"></select></label>
+            <form id="form">
+                <label>Grading Scheme <select id="scheme"></select></label>
+                <div id="courses"></div>
+                <button type="button" id="add">Add course</button>
+                <button type="submit">Calculate GPA</button>
+            </form>
 
-    <form id="form">
-      <div id="courses"></div>
-      <button type="button" id="add">Add course</button>
-      <button type="submit">Calculate GPA</button>
-    </form>
+            <p id="result" aria-live="polite"></p>
+        </main>
 
-    <p id="result" aria-live="polite"></p>
-  </main>
-
-  <template id="row">
-    <div class="course">
-      <input class="name" placeholder="Course name" aria-label="Course name">
-      <input class="credits" type="number" placeholder="Credit hours" min="0.5" max="30" step="0.5" required aria-label="Credits">
-      <select class="grade" title="letter grade" aria-label="Grade"></select>
-      <button type="button" class="remove">Remove</button>
+        <template id="row">
+            <div class="course">
+                <input class="name" placeholder="Course name" aria-label="Course name">
+                <input class="credits" type="number" placeholder="Credit hours" min="0.5" max="30" step="0.5" required aria-label="Credits">
+                <select class="grade" title="letter grade" aria-label="Grade"></select>
+                <button type="button" class="remove">Remove</button>
+            </div>
+        </template>
     </div>
-  </template>
 
-  <script src="{{ url_for('static', filename='app.js') }}"></script>
+      <script src="../static/app.js"></script>
 </body>
 </html>
