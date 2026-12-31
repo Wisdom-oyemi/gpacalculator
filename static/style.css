@@ -1,0 +1,28 @@
+:root {
+  --bg: #ffffff;
+  --text: #1a1a1a;
+  --accent: #1f4e8c;
+  --border: #c8c8c8;
+  --radius: 4px;
+  --gap: 0.75rem;
+  --font: system-ui, sans-serif;
+}
+
+body { background: var(--bg); color: var(--text); font-family: var(--font); margin: 0; }
+main { max-width: 36rem; margin: 2rem auto; padding: 0 1rem; }
+
+input, select, button {
+  font: inherit;
+  padding: 0.4rem 0.6rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+}
+button { cursor: pointer; }
+button[type="submit"] { background: var(--accent); border-color: var(--accent); color: #fff; }
+
+#courses { margin: var(--gap) 0; }
+.course { display: flex; flex-wrap: wrap; gap: var(--gap); margin-bottom: var(--gap); }
+.name { flex: 1; min-width: 10rem; }
+.credits { width: 7.5rem; }
+
+#result { font-size: 1.5rem; }
